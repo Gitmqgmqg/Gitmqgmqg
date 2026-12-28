@@ -18,6 +18,7 @@
 | `spec-and-quote-templates` | 规格书与报价模板 |
 | `hmi-design-system` | HMI 画面设计规范 |
 | `automation-scripts` | 可复用脚本工具 |
+| `marine-skills` | 船舶电气工程 Agent 技能包 |
 | `github-ops` | 账号管理与自动化配置 |
 
 > 业务类仓库均为私有，仅公开本页导航。
